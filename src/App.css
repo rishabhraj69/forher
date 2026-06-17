@@ -1,0 +1,55 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#050505;
+  color:white;
+  overflow-x:hidden;
+  font-family:"Poppins",sans-serif;
+}
+
+#root{
+  width:100%;
+}
+
+.heart{
+  position:fixed;
+  font-size:28px;
+  pointer-events:none;
+  z-index:999;
+  animation:float 10s linear infinite;
+  filter:drop-shadow(0 0 10px #ff4d6d);
+}
+
+.h1{left:10%;}
+.h2{left:35%;}
+.h3{left:60%;}
+.h4{left:85%;}
+
+.h1{animation-delay:0s;}
+.h2{animation-delay:2s;}
+.h3{animation-delay:4s;}
+.h4{animation-delay:6s;}
+
+@keyframes float{
+  0%{
+    transform:translateY(100vh);
+    opacity:0;
+  }
+
+  20%{
+    opacity:1;
+  }
+
+  100%{
+    transform:translateY(-120px);
+    opacity:0;
+  }
+}

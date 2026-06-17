@@ -1,0 +1,74 @@
+.timeline {
+  background: #050505;
+  padding: 120px 20px;
+  position: relative;
+}
+
+.timeline h2 {
+  text-align: center;
+  font-size: 4rem;
+  color: #ff4d6d;
+  margin-bottom: 80px;
+
+  text-shadow:
+    0 0 20px rgba(255,77,109,0.8),
+    0 0 50px rgba(255,77,109,0.4);
+}
+
+.memory-card {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 35px;
+
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+
+  border-radius: 25px;
+
+  border: 1px solid rgba(255,77,109,0.25);
+
+  box-shadow:
+    0 0 20px rgba(255,77,109,0.15);
+
+  transition: 0.4s ease;
+}
+
+.memory-card:hover {
+  transform: translateY(-10px);
+
+  box-shadow:
+    0 0 35px rgba(255,77,109,0.35);
+}
+
+.memory-card h3 {
+  color: #ff758f;
+  font-size: 1.7rem;
+  margin-bottom: 10px;
+}
+
+.memory-card span {
+  display: block;
+  color: #ffb3c1;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+}
+
+.memory-card p {
+  color: white;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+@media (max-width: 768px) {
+  .timeline h2 {
+    font-size: 2.8rem;
+  }
+
+  .memory-card {
+    padding: 25px;
+  }
+
+  .memory-card h3 {
+    font-size: 1.3rem;
+  }
+}

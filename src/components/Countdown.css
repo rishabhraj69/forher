@@ -1,0 +1,70 @@
+.countdown{
+  background:#050505;
+  padding:120px 20px;
+  text-align:center;
+}
+
+.countdown h2{
+  color:#ff4d6d;
+  font-size:3rem;
+  margin-bottom:60px;
+
+  text-shadow:
+  0 0 15px rgba(255,77,109,.8),
+  0 0 40px rgba(255,77,109,.4);
+}
+
+.counter-grid{
+  max-width:1000px;
+  margin:auto;
+
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:25px;
+}
+
+.counter-box{
+  background:rgba(255,255,255,.04);
+
+  border:1px solid rgba(255,77,109,.2);
+
+  border-radius:25px;
+
+  padding:40px 20px;
+
+  backdrop-filter:blur(10px);
+
+  box-shadow:
+  0 0 25px rgba(255,77,109,.15);
+}
+
+.counter-box span{
+  display:block;
+
+  color:#ff758f;
+
+  font-size:4rem;
+  font-weight:bold;
+
+  margin-bottom:10px;
+}
+
+.counter-box p{
+  color:white;
+  font-size:1.1rem;
+}
+
+@media(max-width:768px){
+
+  .countdown h2{
+    font-size:2rem;
+  }
+
+  .counter-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .counter-box span{
+    font-size:2.8rem;
+  }
+}

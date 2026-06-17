@@ -1,0 +1,120 @@
+.hero {
+  width: 100vw;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  text-align: center;
+  position: relative;
+}
+
+.overlay {
+  color: white;
+  padding: 20px;
+  transform: translateY(-40px);
+  z-index: 2;
+}
+
+.overlay h3 {
+  color: #ff758f;
+  font-size: 1.7rem;
+  margin-bottom: 20px;
+  text-shadow: 0 0 15px rgba(255, 117, 143, 0.8);
+}
+
+.overlay h1 {
+  font-size: 6rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+
+  text-shadow:
+    0 0 20px rgba(255, 77, 109, 0.8),
+    0 0 50px rgba(255, 77, 109, 0.5);
+}
+
+.overlay p {
+  font-size: 1.4rem;
+  max-width: 800px;
+  margin: auto;
+  margin-bottom: 40px;
+  line-height: 1.7;
+}
+
+.story-btn,
+.music-btn {
+  padding: 16px 40px;
+  border: none;
+  border-radius: 50px;
+
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  margin: 10px;
+
+  box-shadow:
+    0 0 20px rgba(255, 77, 109, 0.4),
+    0 0 40px rgba(255, 77, 109, 0.2);
+}
+
+.story-btn {
+  background: linear-gradient(
+    135deg,
+    #ff4d6d,
+    #b3003c
+  );
+}
+
+.story-btn:hover {
+  transform: translateY(-4px) scale(1.05);
+
+  box-shadow:
+    0 0 30px rgba(255, 77, 109, 0.8),
+    0 0 60px rgba(255, 77, 109, 0.4);
+}
+
+.music-btn {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+}
+
+.music-btn:hover {
+  transform: translateY(-4px) scale(1.05);
+
+  background: rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+  .overlay {
+    transform: translateY(-20px);
+  }
+
+  .overlay h1 {
+    font-size: 3.3rem;
+  }
+
+  .overlay h3 {
+    font-size: 1.2rem;
+  }
+
+  .overlay p {
+    font-size: 1rem;
+    padding: 0 15px;
+  }
+
+  .story-btn,
+  .music-btn {
+    display: block;
+    width: 250px;
+    margin: 12px auto;
+  }
+}
